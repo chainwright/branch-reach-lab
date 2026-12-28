@@ -9,6 +9,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: npm run build
+      - name: upload (a fixed command, the secret is only here)
+        run: tar --version
         env:
           DEPLOY_TOKEN: ${{ secrets.DEPLOY_TOKEN }}
   guarded:
